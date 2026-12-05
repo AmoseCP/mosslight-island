@@ -1,0 +1,16 @@
+Island Keeper
+Adapted from Quaternius assets, all CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Universal Base Characters
+https://quaternius.com/packs/universalbasecharacters.html
+Head, eyes, and eyebrows from Superhero_Male_FullBody, hair from Hair_SimpleParted.
+
+Modular Character Outfits - Fantasy
+https://quaternius.com/packs/modularcharacteroutfitsfantasy.html
+Male_Peasant outfit and regular male skeleton.
+
+Universal Animation Library
+https://quaternius.com/packs/universalanimationlibrary.html
+Idle, Walk, Interact, and Dance from the Godot-compatible UAL1 Standard release,
+retargeted to the outfit's rest pose.

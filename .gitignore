@@ -1,0 +1,12 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+/builds/
+/release/
+
+# Original asset pack duplicates in formats not used by this Godot project.
+/FBX/
+/OBJ/
+/Textures/
+/Unity/
+/Unreal Engine/
