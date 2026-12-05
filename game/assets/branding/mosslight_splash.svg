@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#132c35"/><stop offset=".58" stop-color="#244a4b"/><stop offset="1" stop-color="#193a40"/></linearGradient>
+    <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#4c958b"/><stop offset="1" stop-color="#1c5056"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#f8d895" stop-opacity=".55"/><stop offset="1" stop-color="#f8d895" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="1190" cy="180" r="220" fill="url(#halo)"/>
+  <circle cx="1190" cy="180" r="67" fill="#f7e6b0"/>
+  <g fill="#e6ebc9" opacity=".8"><circle cx="267" cy="168" r="4"/><circle cx="424" cy="106" r="5"/><circle cx="720" cy="204" r="3"/><circle cx="956" cy="92" r="4"/><circle cx="1365" cy="324" r="4"/><path d="m365 287 7 17 17 7-17 7-7 17-7-17-17-7 17-7z"/><path d="m971 258 5 12 12 5-12 5-5 12-5-12-12-5 12-5z"/></g>
+  <path d="M0 552q183-73 355 0t347 0 347 0 347 0 347 0v348H0z" fill="url(#sea)"/>
+  <path d="M0 616q173-44 345 0t348 0 350 0 350 0 207 0M0 718q171-42 342 0t351 0 349 0 351 0 207 0M0 811q174-32 346 0t350 0 350 0 350 0 207 0" fill="none" stroke="#a4d4b2" stroke-width="7" stroke-linecap="round" opacity=".42"/>
+  <path d="M252 568q104-115 223-94 61-141 188-86 90-143 219-75 84-88 195-45 93 35 135 117-165 164-407 164-272 0-553 19z" fill="#9ab982"/>
+  <path d="M344 547q82-85 166-46 64-92 148-54 66-84 138-43 56-60 127-22 60 34 85 98-279 92-664 67z" fill="#577d5c"/>
+  <path d="M794 447V292" stroke="#eddbad" stroke-width="17" stroke-linecap="round"/>
+  <path d="M767 306q27-67 54 0v18h-54z" fill="#f5d98e" stroke="#ffefc1" stroke-width="7"/>
+  <circle cx="794" cy="311" r="66" fill="url(#halo)"/>
+  <path d="M512 482q-37-117 28-167 72 51 31 174m68-30q-15-128 64-157 61 70-6 177m74-47q21-120 79-143 54 62 9 158" fill="#24483f"/>
+  <path d="M462 514q13-113 71-157 61 48 42 153m245-92q30-109 83-128 53 55 15 144" fill="#35614b"/>
+  <g fill="#d7c69a"><path d="M1061 499h98v74h-98z"/><path d="m1047 503 63-52 63 52z"/></g>
+  <path d="M1086 533h21v40h-21zm43-11h17v21h-17z" fill="#496153"/>
+  <path d="M0 878q190-27 380 0t380 0 380 0 460 0" fill="none" stroke="#b3d9b2" stroke-width="5" opacity=".48"/>
+  <g text-anchor="middle" font-family="Noto Sans CJK SC, Noto Sans SC, sans-serif">
+    <text x="800" y="717" fill="#f5e8c4" font-size="73" font-weight="700" letter-spacing="13">苔 光 岛</text>
+    <text x="800" y="771" fill="#d3d8b9" font-size="24" font-weight="500" letter-spacing="9">M O S S L I G H T   I S L A N D</text>
+  </g>
+</svg>
